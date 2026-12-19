@@ -1,0 +1,15 @@
+# gitleaks configuration — extends the default rule set.
+title = "Secret scanning"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Non-secret test fixtures and documentation placeholders"
+regexes = [
+  '''test-only-[a-z0-9-]+''',
+  '''DemoPass2026''',
+]
+paths = [
+  '''package-lock\.json''',
+]
